@@ -11,6 +11,7 @@
 | [幸子 alpha2webm](alpha2webm/) | 把透明底 Alpha 视频批量转 WebM，给 OBS 用 | Windows |
 | [幸子 OBS 虚拟摄像头修复](obs-virtualcam-fix/) | OBS 虚拟摄像头没注册时的修复脚本，一键搞定 | Windows |
 | [幸子调音包](audio-setup/) | 直播间人声调音教程 + 安装包：装什么、怎么接、调哪里、调到多少 | Windows + 文档 |
+| [幸子 LUT 调色](luts/) | 四个 .cube 调色预设：冷白、提亮、浓郁、清透，OBS 加个滤镜就能用 | OBS / 剪映 / PR / 达芬奇 |
 
 ## 下载
 
