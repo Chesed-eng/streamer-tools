@@ -1,0 +1,16 @@
+{
+  "hub_url": "https://monitor.chaociyuanshidai.com",
+  "token": "REPLACE_WITH_YOUR_TOKEN",
+  "room": "",
+  "label": "",
+  "watch_procs": [],
+  "net_targets": [
+    ["223.5.5.5", 53],
+    ["114.114.114.114", 53]
+  ],
+  "obs": {
+    "host": "127.0.0.1",
+    "port": 4455,
+    "password": ""
+  }
+}

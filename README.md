@@ -1,0 +1,22 @@
+# 直播工具合集
+
+公司内部用的直播小工具，源码和文档集中在这一个仓库里。装好的程序（exe / zip）在 **Releases** 页下载，不进仓库。
+
+## 都有什么
+
+| 工具 | 干什么用 | 平台 |
+|---|---|---|
+| [贴贴礼物单](tietie-giftlist/) | 主播礼物清单生成器，选礼物、排顺序、导出一张卡片图 | Windows 桌面 |
+| [直播间时钟](live-clock/) | 网页版直播环节倒计时，OBS 浏览器源直接用 | 网页 |
+| [LiveMonitor](live-monitor/) | 直播电脑性能监控：本地版出报告，云端版多机实时看板 | Windows + 云端 |
+| [alpha2webm](alpha2webm/) | 把透明底 Alpha 视频批量转 WebM，给 OBS 用 | Windows |
+| [调音包文档](audio-setup/) | 直播间调音流程、接线说明、预设数值、调音师 SOP | 文档 |
+
+## 下载
+
+去 **Releases** 页找对应版本下载。大文件都放在 Release 附件里，仓库本身只有源码。
+
+## 注意
+
+- 仓库里**不含任何密钥、token 或本机配置**。需要配置的地方都给了 `*.example.json` 模板，下载后自己填。
+- 调音包里声核、虚拟跳线、FlexASIO 是厂商官方安装包，来源见 [audio-setup/安装顺序.txt](audio-setup/安装顺序.txt)。本仓库只放使用文档。

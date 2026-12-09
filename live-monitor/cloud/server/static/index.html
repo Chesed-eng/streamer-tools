@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>直播机房监控</title>
+  <link rel="stylesheet" href="style.css?v=20261209g">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">直播机房监控</div>
+    <div class="stats">
+      <span class="stat"><span class="dot online-dot"></span>在线 <b id="online-count">0</b> 台</span>
+      <span class="stat"><span class="dot alert-dot"></span>告警 <b id="alert-count">0</b> 台</span>
+      <span class="stat">时间 <b id="clock">--:--:--</b></span>
+    </div>
+  </header>
+  <main id="cards" class="cards"></main>
+  <div id="detail" class="detail hidden"></div>
+  <script src="app.js?v=20261209i"></script>
+</body>
+</html>

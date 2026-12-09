@@ -1,0 +1,56 @@
+# ==== 大二进制 / 安装包（一律走 GitHub Release 附件，不进仓库）====
+*.exe
+*.zip
+*.msi
+*.7z
+*.rar
+*.dll
+*.pyd
+*.so
+*.ttf
+*.otf
+*.woff
+*.woff2
+
+# ==== Python 产物 ====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+build/
+dist/
+*.spec.bak
+*.egg-info/
+
+# ==== 凭据 / 本机配置：绝对不能进仓库 ====
+config.json
+config.local.json
+*.token
+*.secret
+.env
+.env.*
+Audcore-data/
+identity.json
+installation.json
+
+# ==== 日志 / 数据 ====
+*.log
+*.db
+*.sqlite
+*.sqlite3
+logs/
+outbox/
+
+# ==== 备份文件 ====
+*.bak
+*.bak-*
+*.bak.*
+*.orig
+*~
+
+# ==== 编辑器 / 系统 ====
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

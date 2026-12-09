@@ -1,0 +1,21 @@
+{
+  "默认场景": {
+    "entries": [],
+    "canvas": {
+      "w": 1080,
+      "h": 1080,
+      "scale": 1.778,
+      "compress": 1.0,
+      "img": 72.0,
+      "gap": 1.05,
+      "box_w": 20,
+      "box_h": 20,
+      "box_x": 0.0,
+      "box_y": 0.0,
+      "user_scale": 46.44,
+      "content_x": 0.0,
+      "content_y": 0.0
+    }
+  },
+  "_last": "默认场景"
+}
