@@ -13,7 +13,12 @@
 
 ## 下载
 
-去 **Releases** 页找对应版本下载。大文件都放在 Release 附件里，仓库本身只有源码。
+去 **[Releases](https://github.com/Chesed-eng/streamer-tools/releases)** 页下载。大文件都放 Release 附件里，仓库本身只有源码。
+
+最新版本 [v1.0.0](https://github.com/Chesed-eng/streamer-tools/releases/tag/v1.0.0)：
+
+- [贴贴礼物单 v1.0.0](https://github.com/Chesed-eng/streamer-tools/releases/download/v1.0.0/tietie-giftlist-v1.0.0.zip) · 136 MB · 免安装，解压双击
+- [LiveMonitor 采集端 v1.0.0](https://github.com/Chesed-eng/streamer-tools/releases/download/v1.0.0/live-monitor-v1.0.0.zip) · 30 MB · 解压后先填 config.json 再启动
 
 ## 注意
 
