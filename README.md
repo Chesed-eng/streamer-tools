@@ -10,13 +10,17 @@
 | [幸子 LiveMonitor](live-monitor/) | 直播电脑性能监控：本地版出报告，云端版多机实时看板 | Windows + 云端 |
 | [幸子 alpha2webm](alpha2webm/) | 把透明底 Alpha 视频批量转 WebM，给 OBS 用 | Windows |
 | [幸子 OBS 虚拟摄像头修复](obs-virtualcam-fix/) | OBS 虚拟摄像头没注册时的修复脚本，一键搞定 | Windows |
-| [幸子调音包文档](audio-setup/) | 直播间调音流程、接线说明、预设数值、调音师 SOP | 文档 |
+| [幸子调音包](audio-setup/) | 直播间人声调音教程 + 安装包：装什么、怎么接、调哪里、调到多少 | Windows + 文档 |
 
 ## 下载
 
 去 **[Releases](https://github.com/Chesed-eng/streamer-tools/releases)** 页下载。大文件都放 Release 附件里，仓库本身只有源码。
 
-最新版本 [v1.0.0](https://github.com/Chesed-eng/streamer-tools/releases/tag/v1.0.0)：
+最新版本 [v1.1.0](https://github.com/Chesed-eng/streamer-tools/releases/tag/v1.1.0)：
+
+- [幸子调音包 v1.1.0](https://github.com/Chesed-eng/streamer-tools/releases/download/v1.1.0/xingzi-audio-setup-v1.1.0.zip) · 321 MB · KOOK + 声核 + 虚拟跳线 + 4 个预设，解压先看「先看这个.txt」
+
+历史版本 [v1.0.0](https://github.com/Chesed-eng/streamer-tools/releases/tag/v1.0.0)：
 
 - [幸子贴贴礼物单 v1.0.0](https://github.com/Chesed-eng/streamer-tools/releases/download/v1.0.0/tietie-giftlist-v1.0.0.zip) · 136 MB · 免安装，解压双击
 - [幸子 LiveMonitor 采集端 v1.0.0](https://github.com/Chesed-eng/streamer-tools/releases/download/v1.0.0/live-monitor-v1.0.0.zip) · 30 MB · 解压后先填 config.json 再启动
