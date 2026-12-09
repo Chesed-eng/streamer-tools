@@ -6,11 +6,11 @@
 
 | 工具 | 干什么用 | 平台 |
 |---|---|---|
-| [贴贴礼物单](tietie-giftlist/) | 主播礼物清单生成器，选礼物、排顺序、导出一张卡片图 | Windows 桌面 |
-| [LiveMonitor](live-monitor/) | 直播电脑性能监控：本地版出报告，云端版多机实时看板 | Windows + 云端 |
-| [alpha2webm](alpha2webm/) | 把透明底 Alpha 视频批量转 WebM，给 OBS 用 | Windows |
-| [OBS Virtual Camera Fix](obs-virtualcam-fix/) | OBS 虚拟摄像头没注册时的修复脚本，一键搞定 | Windows |
-| [调音包文档](audio-setup/) | 直播间调音流程、接线说明、预设数值、调音师 SOP | 文档 |
+| [幸子贴贴礼物单](tietie-giftlist/) | 主播礼物清单生成器，选礼物、排顺序、导出一张卡片图 | Windows 桌面 |
+| [幸子 LiveMonitor](live-monitor/) | 直播电脑性能监控：本地版出报告，云端版多机实时看板 | Windows + 云端 |
+| [幸子 alpha2webm](alpha2webm/) | 把透明底 Alpha 视频批量转 WebM，给 OBS 用 | Windows |
+| [幸子 OBS 虚拟摄像头修复](obs-virtualcam-fix/) | OBS 虚拟摄像头没注册时的修复脚本，一键搞定 | Windows |
+| [幸子调音包文档](audio-setup/) | 直播间调音流程、接线说明、预设数值、调音师 SOP | 文档 |
 
 ## 下载
 
@@ -18,9 +18,9 @@
 
 最新版本 [v1.0.0](https://github.com/Chesed-eng/streamer-tools/releases/tag/v1.0.0)：
 
-- [贴贴礼物单 v1.0.0](https://github.com/Chesed-eng/streamer-tools/releases/download/v1.0.0/tietie-giftlist-v1.0.0.zip) · 136 MB · 免安装，解压双击
-- [LiveMonitor 采集端 v1.0.0](https://github.com/Chesed-eng/streamer-tools/releases/download/v1.0.0/live-monitor-v1.0.0.zip) · 30 MB · 解压后先填 config.json 再启动
-- [OBS Virtual Camera Fix](obs-virtualcam-fix/OBS-VirtualCam-Fix.bat) · 5 KB · 单文件，双击运行，不用 Release
+- [幸子贴贴礼物单 v1.0.0](https://github.com/Chesed-eng/streamer-tools/releases/download/v1.0.0/tietie-giftlist-v1.0.0.zip) · 136 MB · 免安装，解压双击
+- [幸子 LiveMonitor 采集端 v1.0.0](https://github.com/Chesed-eng/streamer-tools/releases/download/v1.0.0/live-monitor-v1.0.0.zip) · 30 MB · 解压后先填 config.json 再启动
+- [幸子 OBS 虚拟摄像头修复](obs-virtualcam-fix/OBS-VirtualCam-Fix.bat) · 5 KB · 单文件，双击运行，不用 Release
 
 ## 注意
 
