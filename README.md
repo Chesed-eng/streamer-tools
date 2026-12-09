@@ -7,7 +7,6 @@
 | 工具 | 干什么用 | 平台 |
 |---|---|---|
 | [贴贴礼物单](tietie-giftlist/) | 主播礼物清单生成器，选礼物、排顺序、导出一张卡片图 | Windows 桌面 |
-| [直播间时钟](live-clock/) | 网页版直播环节倒计时，OBS 浏览器源直接用 | 网页 |
 | [LiveMonitor](live-monitor/) | 直播电脑性能监控：本地版出报告，云端版多机实时看板 | Windows + 云端 |
 | [alpha2webm](alpha2webm/) | 把透明底 Alpha 视频批量转 WebM，给 OBS 用 | Windows |
 | [调音包文档](audio-setup/) | 直播间调音流程、接线说明、预设数值、调音师 SOP | 文档 |
